@@ -1,38 +1,46 @@
-# MCP Memory Explorer (Neural Network Edition) 🧠✨
+# 🚀 MCP Mission Control Station (v2.0)
 
-Une interface de visualisation 3D ultra-fluide pour explorer le Knowledge Graph du serveur MCP `memory`. Ce projet transforme vos données de mémoire à long terme en un réseau neuronal interactif, spectaculaire et performant.
+Une interface de visualisation 3D ultra-premium pour votre mémoire MCP, inspirée par l'esthétique "Hard Tech" de SpaceX, Tesla et Neuralink.
 
-![Neural Network Visualization](https://raw.githubusercontent.com/kilass/graphviz-mcp-memory-explorer/main/frontend/src/assets/hero.png)
+![License](https://img.shields.io/badge/License-MIT-orange.svg)
+![Version](https://img.shields.io/badge/Version-2.0-blue.svg)
+![Style](https://img.shields.io/badge/Style-Hard_Tech-black.svg)
 
-## 🚀 Caractéristiques
+## ✨ Caractéristiques de la V2
 
-- **Rendu "Neural Network"** : Visualisation organique style cerveau avec des halos de lueur (sprites) et des impulsions électriques.
-- **Optimisation Extrême** : Utilisation de techniques de rendu légères (sprites 2D dans un espace 3D) pour une fluidité parfaite même sur des configurations modestes.
-- **Physique "Soleil & Gravité"** : Les nœuds les plus connectés sont plus gros et changent de couleur (du bleu froid au jaune/rouge chaud) selon leur activité.
-- **Filtres Dynamiques** : Interface "Glassmorphism" pour filtrer les entités par catégorie en temps réel.
-- **Side-Panel Détaillé** : Exploration complète des observations et des relations synaptiques de chaque nœud.
-- **Dockerisé** : Déploiement en une seule commande avec montage du volume de données en lecture seule.
+Cette version marque une rupture radicale avec le design organique pour adopter une station de contrôle technique de haute précision.
 
-## 🛠️ Installation & Lancement
+*   **🏗️ Géométrie Hexagonale 3D** : Les entités sont représentées par des hexagones extrudés en acier brossé avec des arêtes lumineuses.
+*   **🌓 Dual-Theme System** : Basculez entre le **Dark Mode** (Noir Absolu SpaceX) et le **Light Mode** (Blueprint/Lab blanc) en un clic.
+*   **📡 Scan Synaptique (Glow Blue)** : Un système de filtrage non-destructif qui illumine les catégories sélectionnées en **Cyber Blue** sans perturber la physique du graphe.
+*   **🚀 Navigation Balistique** : Liens incurvés rappelant les trajectoires orbitales avec flux de particules haute fréquence.
+*   **📊 HUD SpaceX** : Interface utilisateur en Glassmorphism extrême avec typographie monospacée technique et animations de ressorts réactives (Framer Motion).
+*   **🧊 Grille Micrométrique** : Intégration d'une grille de référence spatiale pour une précision visuelle accrue.
+
+## 🛠️ Stack Technique
+
+*   **Frontend** : React, Three.js, React-Force-Graph-3D, Framer Motion, Lucide-React.
+*   **Backend** : Node.js, Express (Parsing JSONL haute performance).
+*   **Infrastructure** : Docker & Docker Compose.
+
+## 🚀 Installation Rapide
 
 ### Prérequis
-- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
-- Le serveur MCP `memory` activé (via la Gateway Docker ou LM Studio).
+*   Docker & Docker Compose installés.
+*   Un volume nommé `claude-memory` contenant vos fichiers `.jsonl` de mémoire MCP.
 
-### Lancement rapide
-1. Clonez ce dépôt.
-2. Lancez le projet avec Docker Compose :
-   ```bash
-   docker-compose up -d --build
-   ```
-3. Accédez à l'interface sur [http://localhost:3001](http://localhost:3001).
+### Lancement
+```bash
+docker-compose up -d --build
+```
+L'interface est accessible sur : [http://localhost:3001](http://localhost:3001)
 
-## 📂 Configuration Docker
-
-Le projet est configuré pour lire le volume `claude-memory` (utilisé par la Gateway Docker de Docker Desktop). Si vous utilisez un volume différent, modifiez le fichier `docker-compose.yml`.
-
-## 🎨 Design
-Inspiré par l'esthétique clinique d'Apple et l'imagerie biomédicale, le projet utilise Three.js et React Force Graph.
+## 🎮 Commandes de Navigation
+*   **Rotation** : Clic gauche + glisser.
+*   **Zoom** : Molette de la souris.
+*   **Panoramique** : Clic droit + glisser.
+*   **Sélection** : Cliquez sur un hexagone pour ouvrir la **Console de Télémétrie**.
+*   **Scan** : Utilisez le HUD en bas à gauche pour filtrer par catégorie.
 
 ---
-Développé avec passion par [Loïc Eymael](https://github.com/kilass) & Antigravity.
+*Propulsé par la vision Hard Tech. Forgez votre mémoire IA avec précision.*

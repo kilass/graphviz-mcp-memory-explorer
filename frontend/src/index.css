@@ -1,12 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
+
 :root {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  line-height: 1.5;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.2;
   font-weight: 400;
 
   color-scheme: dark;
   color: #ffffff;
-  /* Fond très profond, presque noir avec une très légère touche de bleu nuit */
-  background-color: #030305;
+  background-color: #000000;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -21,6 +22,7 @@ body {
   min-width: 320px;
   min-height: 100vh;
   overflow: hidden;
+  background-color: #000000;
 }
 
 #root {
@@ -28,17 +30,48 @@ body {
   height: 100vh;
 }
 
-/* Custom scrollbar pour les panneaux */
+/* Typographie technique SpaceX */
+h1, h2, h3, .tech-font {
+  font-family: 'Inter', sans-serif;
+  letter-spacing: -0.05em;
+  text-transform: uppercase;
+}
+
+.mono-font {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  letter-spacing: -0.02em;
+}
+
+/* Custom scrollbar technique */
 ::-webkit-scrollbar {
-  width: 6px;
+  width: 4px;
 }
 ::-webkit-scrollbar-track {
-  background: transparent;
+  background: rgba(255, 255, 255, 0.02);
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.2);
-  border-radius: 4px;
+  background: #222222;
+  border-radius: 0px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.4);
+  background: #ff5c00;
+}
+
+/* Glassmorphism SpaceX */
+.glass-panel {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.steel-border {
+  border: 1px solid #222222;
+}
+
+.active-accent {
+  color: #ff5c00;
+  text-shadow: 0 0 10px rgba(255, 92, 0, 0.3);
 }
